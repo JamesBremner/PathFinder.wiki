@@ -46,7 +46,9 @@ e 4
 1 -> 2 -> 3 -> 4 ->  Cost is 6
 ```
 
-![image](https://user-images.githubusercontent.com/2046227/120937017-05a78680-c6d9-11eb-9571-57d70303c1c1.png)
+# Algorithm
+
+Finds path using the Dijkstra algorithm.  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
 
 
