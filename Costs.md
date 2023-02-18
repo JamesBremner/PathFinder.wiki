@@ -39,19 +39,13 @@ Link costs can be negative.  In this case an offset cost will be added to every 
 1 | e
 2 | node name<br>-1 for paths to all nodes
 
-## Example
+## Examples
 
-```
-format costs
-l 1 2 1
-l 2 3 1
-l 2 4 10
-l 4 3 1
-s 1
-e 4
 
-1 -> 2 -> 3 -> 4 ->  Cost is 6
-```
+![image](https://user-images.githubusercontent.com/2046227/219882911-22384e7a-a841-4325-ab93-7df2ec108529.png)
+
+![image](https://user-images.githubusercontent.com/2046227/219882826-46f04e52-dd65-46ed-9004-cfe24937cb2b.png)
+
 
 # Algorithm
 
