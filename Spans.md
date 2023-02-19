@@ -34,3 +34,7 @@ span links
 </pre>
 
 ![image](https://user-images.githubusercontent.com/2046227/120936975-d6911500-c6d8-11eb-9bc2-c67df948fbde.png)
+
+# Algorithm
+
+[Prim's Algorithm](https://en.wikipedia.org/wiki/Prim%27s_algorithm)
