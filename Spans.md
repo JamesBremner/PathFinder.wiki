@@ -16,6 +16,15 @@ The first line specifies the calculation required.  It must contain
 3 | dst node name
 4 | cost
 
+## Start
+
+Specify name of node used as the root of the spanning tree.  If unspecified, an arbitrary root node will be selected.
+
+| Column | Description |
+|---|---|
+1 | s
+2 | root node name
+
 ## Example Run
 
 <pre>
