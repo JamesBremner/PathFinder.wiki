@@ -1,0 +1,37 @@
+The option finds a reasonable tour through a graph that visits every node.
+The order of visiting nodes will be displayed, with a graphical representation.
+
+# Input
+
+## Format
+
+The first line specifies the calculation required. It must contain
+
+`format sales`
+
+### Cities
+
+| Column | Description |
+|---|---|
+1 | 'c' for city
+2 | x location
+3 | y location
+4 | name
+
+The cities will all be connected by links with cost equivalent to the Pythagorean distance between them.
+
+# Example
+
+<pre>
+format sales
+c 1 5 a
+c 3 7 b
+c 5 5 c
+c 5 1 d
+c 2 1 e
+c 3 3 f
+
+route b -> a -> e -> f -> c -> d ->
+</pre>
+
+ ![image](https://user-images.githubusercontent.com/2046227/120936942-a77aa380-c6d8-11eb-9f4d-6b2c59e4edc3.png)
