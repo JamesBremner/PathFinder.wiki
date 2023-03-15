@@ -110,3 +110,10 @@ total flow 8.000000
 3 -> 4 capacity 6 used 6
 ```
 
+# Algorithm
+
+1. Find a path from a source to a destination, using the Dijkstra algorithm
+1. Find minimum capacity of any link on the path
+1. Reduce capacity of all links on path by minimum capacity
+1. Remove any link that now has zero capacity
+1. Repeat above steps until no more paths can be found.
