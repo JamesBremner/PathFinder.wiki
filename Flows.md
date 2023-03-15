@@ -1,4 +1,4 @@
-This option finds maximum flow through graph of links with specified maximum capacity
+This option finds maximum flow through graph of directed links with specified maximum capacity
 
 # Input
 
@@ -23,7 +23,7 @@ Available calculations
 |---|---|
 1 | g for graph
 
-If present, this must be the second line.  It specifies that the links are directed.  If absent the links are undirected.
+This must be the second line.  It specifies that the links are directed.  
 
 ## Links
 | Column | Description |
