@@ -8,6 +8,13 @@ The first line specifies the calculation required.  It must contain
 
 `format probs`
 
+## graph mode
+
+| Column | Description |
+|---|---|
+1 | g for graph
+
+If present, this must be the second line.  It specifies that the links are directed.
 
 ## Links
 | Column | Description |
@@ -27,6 +34,7 @@ The first line specifies the calculation required.  It must contain
 
 ```
 format probs
+g
 l u c 0.3
 l u d 0.5
 l c a 0.2
