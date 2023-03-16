@@ -1,4 +1,4 @@
-This option finds the probability that an end node can be reached when links are available with specified probability
+This option finds the probability that an end node can be reached when directed links are available with specified probability
 
 # Input
 
