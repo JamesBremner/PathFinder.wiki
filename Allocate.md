@@ -36,3 +36,6 @@ l child2 chore3
 
 ![image](https://user-images.githubusercontent.com/2046227/196762345-bce53cae-af2d-4090-98ae-76f794d2b25e.png)
 
+# Algorithm
+
+This is a special case of maximum flow through a graph, with multiple sources ( agents ) and sinks ( tasks ) and all edges have their capacity set to 1.  If there is a 'flow' from an agent to a task, then it indicates the agent should be assigned to the task.
