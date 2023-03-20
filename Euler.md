@@ -23,3 +23,11 @@ WHILE true
 Pathfinder implements this algorithm, here is a screenshot
 
 ![image](https://user-images.githubusercontent.com/2046227/226379445-e20fc17b-e66d-43d2-a5e0-bf9540eb9514.png)
+
+Performance Results, using the graphex application:
+
+| Node Count | Run Time ( secs ) |
+|---|---|
+1,000 | 0.02
+10,000 | 2.0
+100,000 | 125.0
