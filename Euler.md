@@ -19,3 +19,7 @@ WHILE true
     IF no unused edge
         STOP
 ```
+
+Pathfinder implements this algorithm, here is a screenshot
+
+![image](https://user-images.githubusercontent.com/2046227/226379445-e20fc17b-e66d-43d2-a5e0-bf9540eb9514.png)
