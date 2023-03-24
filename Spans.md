@@ -47,3 +47,11 @@ span links
 # Algorithm
 
 [Prim's Algorithm](https://en.wikipedia.org/wiki/Prim%27s_algorithm)
+
+# Performance
+
+| Vertex Count | Run time, seconds |
+|---|---|
+| 1,000 | 0.1 |
+|10,000 | 4 |
+|100,000 | 410 |
