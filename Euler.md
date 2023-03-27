@@ -29,5 +29,5 @@ Performance Results, using the graphex application:
 | Node Count | Run Time ( secs ) |
 |---|---|
 1,000 | 0.02
-10,000 | 2.0
-100,000 | 125.0
+10,000 | 0.2
+100,000 | 15.0
