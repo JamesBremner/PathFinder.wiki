@@ -1,4 +1,4 @@
-This option finds the cycles in a directed graph
+This option finds the cycles in a graph.  For undirected graphs, 'cycles' that involve shuttling back and forth along a single edge are ignored.
 
 # Input
 
