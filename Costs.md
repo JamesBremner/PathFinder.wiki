@@ -51,5 +51,13 @@ Link costs can be negative.  In this case an offset cost will be added to every 
 
 Finds path using the Dijkstra algorithm.  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
+# Performance
+
+Run time for running the Dijkstra algorithm to find the cheapest paths from one randomly selected vertex to every other vertex on large graphs downloaded from https://dyngraphlab.github.io/.  Longest result from 3 runs using the graphex application.
+
+| Vertex Count | Edge Count | Run time ( secs ) |
+|---|---|---|
+|10,000 | 50,000 | 0.3 |
+|145,000 | 2,200,000 | 40 |
 
 
