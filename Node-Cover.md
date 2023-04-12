@@ -21,7 +21,7 @@ The first line must be
 # Example
 
 ```
-format cams
+format cover
 l 0 1
 l 0 2
 l 1 2
