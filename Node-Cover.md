@@ -33,6 +33,22 @@ l 3 5
 
 ![image](https://user-images.githubusercontent.com/2046227/122287129-9abb3400-cebe-11eb-9095-530755d9447d.png)
 
+# Algorithm
+
+```
+LOOP V over vertices
+  IF V is a leaf node ( degree 1 )
+     Add V to to cover set
+LOOP E over edges
+  Set V1, and v2 to the vertices connected by E
+  IF V1 and V2 are NOT in set
+      Set v to V1
+      IF V2 degree > V1 degree
+           Set v to V2
+      Add v to cover set.
+``` 
+      
+
 # Performance
 
 To find a set of vertices that cover every link of a randomly generated graph of 100,000 vertices and 300,000 edges requires 0.2 seconds
