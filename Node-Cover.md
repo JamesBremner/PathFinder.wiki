@@ -8,7 +8,7 @@ A space delimited text file.
 
 The first line must be
 
-`format cams`
+`format cover`
 
 ## Links
 
