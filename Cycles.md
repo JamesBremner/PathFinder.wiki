@@ -27,7 +27,7 @@ l c d
 l d a
 ```
 
-![image](https://user-images.githubusercontent.com/2046227/224573362-b6a038ef-3ee3-4085-ace5-e06ac3c89b9f.png)
+![image](https://user-images.githubusercontent.com/2046227/236245903-11cae566-9f38-40cd-b263-732b51cca2ea.png)
 
         
 # Algorithm
