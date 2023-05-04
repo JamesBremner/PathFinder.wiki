@@ -17,13 +17,6 @@ The first line specifies the calculation required.  It must contain
 3 | dst node name
 
 
-## start
-| Column | Description |
-|---|---|
-1 | s
-2 | starting node name
-
-
 # Example
 
 ```
@@ -32,7 +25,6 @@ l a b
 l b c
 l c d
 l d a
-s a
 ```
 
 ![image](https://user-images.githubusercontent.com/2046227/224573362-b6a038ef-3ee3-4085-ace5-e06ac3c89b9f.png)
