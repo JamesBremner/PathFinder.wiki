@@ -1,4 +1,4 @@
-This option finds the cycles in a graph.  For undirected graphs, 'cycles' that involve shuttling back and forth along a single edge are ignored.
+This option finds the cycles in a graph. A cycle is a path that visits no vertex more than once and returns to its starting point.  For undirected graphs, 'cycles' that involve shuttling back and forth along a single edge are ignored.
 
 # Input
 
