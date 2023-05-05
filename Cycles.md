@@ -16,6 +16,14 @@ The first line specifies the calculation required.  It must contain
 2 | src node name
 3 | dst node name
 
+## start
+
+By default all cycles in the graph are found.  If this line is included the cycles are limited to those that include the specified 'starting' vertex.
+| Column | Description |
+|---|---|
+1 | s
+2 | starting vertex name
+
 
 # Example
 
