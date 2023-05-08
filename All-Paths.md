@@ -49,9 +49,16 @@ e c
 
 # Algorithm
 
- 1. Apply Dijkstra to find cheapest path
- 2. Increment cost of links in path
- 3. Repeat until no new path found
+The algorithm is a modified depth first search
+
+- Start by putting the start vertex on top of a stack.
+- LOOP
+    - IF stack empty, STOP
+    - Take the top vertex of the stack and add it to the visited list and the current path
+    - Add adjacent vertices which aren't in the visited list to the top of the stack.
+    - If the destination has been reached
+        - Add current path to output
+        - Backtrack along path to vertex adjacent to vertex on top of stack, marking vertices as unvisited
 
 
         
