@@ -13,8 +13,11 @@ The first line specifies the calculation required.  It must contain
 | Column | Description |
 |---|---|
 1 | g for graph
+2 | 0 ( default ) edges are undirected<br> 1 edges are directed
+3 | 0 ( default ) for undirected edge cost different is each direction<br> 1 cost applies in both directions
 
-If present, this must be the second line.  It specifies that the links are directed.  If absent the links are undirected.
+
+If present, this must be the second line.  If absent the default values are used.
 
 ## Links
 | Column | Description |
