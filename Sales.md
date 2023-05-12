@@ -20,6 +20,17 @@ The first line specifies the calculation required. It must contain
 
 The cities will all be connected by links with cost equivalent to the Pythagorean distance between them.
 
+## Links
+
+| Column | Description |
+|---|---|
+1 | l for link
+2 | src node name
+3 | dst node name
+4 | cost
+
+Links will be added between nodes where missing with cost set to a large number.  This allows a tour to be found if a critical link is missing, but otherwise only links present in the input will be used.
+
 # Example
 
 <pre>
