@@ -54,7 +54,7 @@ C:\Users\James\code\PathFinder\bin>maze --help
  --solve        fname   solve a maze
 ```
 
-# Example solver
+# Solver Example
 ```
 C:\Users\James\code\PathFinder\bin>maze --solve ../dat/maze1.txt
 5 rows 5 cols
@@ -71,7 +71,7 @@ C:\Users\James\code\PathFinder\bin>maze --solve ../dat/maze1.txt
 +---+---+---+---+---+
 ```
 
-# Example generator
+# Generator Example
 
 ```
 C:\Users\James\code\PathFinder\bin>maze --gen bin --rows 5 --cols 5
