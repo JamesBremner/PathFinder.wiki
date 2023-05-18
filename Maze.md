@@ -37,7 +37,7 @@ format maze
 
 The path through the maze is found using the Dijkstra algorithm. 
 
-Two maze generation algoritms are used:
+Two maze generation algorithms are used:
 
  - binary tree produces simple easily solved mazes. https://en.wikipedia.org/wiki/Maze_generation_algorithm#Simple_algorithms
  - recursive division produces more complex mazes. https://en.wikipedia.org/wiki/Maze_generation_algorithm#Recursive_division_method
