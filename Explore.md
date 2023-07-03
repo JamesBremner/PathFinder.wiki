@@ -55,4 +55,8 @@ e 4 0
 
 # Algorithm
 
-Finds path using the A* algorithm
+Finds path using the A* algorithm.
+
+![image](https://github.com/JamesBremner/PathFinder/assets/2046227/d02e2255-3045-46fd-9727-92b6bf043d31)
+
+https://en.wikipedia.org/wiki/A*_search_algorithm
