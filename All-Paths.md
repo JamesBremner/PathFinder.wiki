@@ -60,9 +60,13 @@ The algorithm is a modified depth first search
         - Add current path to output
         - Backtrack along path to vertex adjacent to vertex on top of stack, marking vertices as unvisited
 
+# Performance
 
-        
+Run time for running the All Paths algorithm to find all the  paths between two randomly selected vertices on large graphs downloaded from https://dyngraphlab.github.io/. Longest result from 3 runs using the graphex application.
 
+| Vertex Count | Edge Count | Run time ( secs ) |
+|---|---|---|
+|4,700 | 27,000 | 20 |
 
 
 
