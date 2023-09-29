@@ -1,5 +1,7 @@
 This option finds the maximal cliques in a graph.  A maximal clique is a completely connected subgraph to which no node outside the clique is connected.
 
+Note that here every member of a clique is reachable from every other, perhaps via a path of several hops.  Sometimes a clique member is defined as being reachable from every other with one hop ( they are all adjacent to each other )
+
 # Input
 
 ## format
