@@ -65,7 +65,7 @@ e h
 
 ```
 
-![image](https://github.com/JamesBremner/PathFinder/assets/2046227/65765ba9-c848-4059-bab5-0f333b347007)
+![image](https://github.com/JamesBremner/PathFinder/assets/2046227/bdc2cf46-b96a-455d-819d-5c4cc263d43d)
 
 # Algorithm
 
