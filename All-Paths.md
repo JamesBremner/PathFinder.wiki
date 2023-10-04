@@ -1,4 +1,4 @@
-This option finds the paths between two nodes in a directed graph
+This option finds all the paths between two nodes in a directed graph
 
 # Input
 
@@ -6,8 +6,23 @@ This option finds the paths between two nodes in a directed graph
 
 The first line specifies the calculation required.  It must contain
 
-`format allPaths`
+`format allpathscosted` for graphs with costed edges
 
+**OR**
+
+`format allpaths` for graphs with uncosted edges
+
+
+## graph mode
+
+| Column | Description |
+|---|---|
+1 | g for graph
+2 | 1 edges are directed
+3 | 1
+
+
+This must be the second line.  
 
 ## Links
 | Column | Description |
@@ -16,12 +31,13 @@ The first line specifies the calculation required.  It must contain
 2 | src node name
 3 | dst node name
 
+
 ## start
 | Column | Description |
 |---|---|
 1 | s
 2 | starting node name
-
+3 | cost  ( if required )
 
 ## end
 | Column | Description |
@@ -33,40 +49,29 @@ The first line specifies the calculation required.  It must contain
 # Example
 
 ```
-format allpaths
-l a b
-l b c
-l a d
-l d c
-l a e
-l e c
-s a
-e c
+format allpathscosted
+g 1 1
+l c d 3
+l d f 4
+l c e 2
+l d e 1
+l e f 2
+l e g 3
+l f g 2
+l g h 2
+l f h 2
+s c
+e h
 
 ```
 
-![image](https://user-images.githubusercontent.com/2046227/224511275-a21fdd5d-8dcd-48f9-870e-d409d187f719.png)
+![image](https://github.com/JamesBremner/PathFinder/assets/2046227/65765ba9-c848-4059-bab5-0f333b347007)
 
 # Algorithm
 
-The algorithm is a modified depth first search
+Yen's Algorithm https://en.wikipedia.org/wiki/Yen%27s_algorithm
 
-- Start by putting the start vertex on top of a stack.
-- LOOP
-    - IF stack empty, STOP
-    - Take the top vertex of the stack and add it to the visited list and the current path
-    - Add adjacent vertices which aren't in the visited list to the top of the stack.
-    - If the destination has been reached
-        - Add current path to output
-        - Backtrack along path to vertex adjacent to vertex on top of stack, marking vertices as unvisited
 
-# Performance
-
-Run time for running the All Paths algorithm to find all the  paths between two randomly selected vertices on large graphs downloaded from https://dyngraphlab.github.io/. Longest result from 3 runs using the graphex application.
-
-| Vertex Count | Edge Count | Run time ( secs ) |
-|---|---|---|
-|4,700 | 27,000 | 20 |
 
 
 
