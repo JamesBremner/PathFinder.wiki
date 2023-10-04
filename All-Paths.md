@@ -72,28 +72,22 @@ e h
 Yen's Algorithm https://en.wikipedia.org/wiki/Yen%27s_algorithm
 
 ```
-IMPORT graph, source and sink
-CLEAR vShortestPaths
-calculate shortest path from source to sink, add to vShortestPaths
-WHILE TRUE
-    CLEAR vPotentialPaths
-    SET work = graph
-    LOOP PF over vShortestPaths
-        LOOP spur over PF
-             REMOVE out edge from spur in work used by PF
-             calculate spurPath, shortest path from spur to sink in work
-             IF spurPath exists
-                 CONTINUE to next iteration of LOOP spur
-             SET newPath to combination of source to spur in PF and spurPath
-             IF newPath NOT in vShortestPaths
-                 ADD newPath to vPotentialPaths
-             END LOOP spur
-         END LOOP PF
-     IF vPotentialPaths empty
-         BREAK out of WHILE TRUE
-     SET spp to shortest path in vPotentialPaths
-     ADD spp to vShortestPaths
-     END WHILE TRUE
+   CLEAR vPotentialPaths
+   SET work = graph
+   LOOP PF over vShortestPaths
+       LOOP spur over PF
+            REMOVE out edge from spur in work used by PF
+            calculate spurPath, shortest path from spur to sink in work
+            IF spurPath exists
+                CONTINUE to next iteration of LOOP spur
+            SET newPath to combination of source to spur in PF and spurPath
+            IF newPath NOT in vShortestPaths
+                ADD newPath to vPotentialPaths
+            END LOOP spur
+        END LOOP PF
+    IF vPotentialPaths NOT empty
+        ADD shortest path in vPotentialPaths to vShortestPaths
+    END WHILE TRUE 
 ```
 
        
