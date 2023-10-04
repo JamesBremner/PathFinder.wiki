@@ -72,6 +72,10 @@ e h
 Yen's Algorithm https://en.wikipedia.org/wiki/Yen%27s_algorithm
 
 ```
+IMPORT graph, source and sink
+CLEAR vShortestPaths
+calculate shortest path from source to sink, add to vShortestPaths
+WHILE TRUE
    CLEAR vPotentialPaths
    SET work = graph
    LOOP PF over vShortestPaths
