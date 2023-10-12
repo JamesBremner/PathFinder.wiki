@@ -112,7 +112,9 @@ total flow 8.000000
 
 # Algorithm
 
-1. Find a path from a source to a destination, using the Dijkstra algorithm
+[Edmonds–Karp](https://en.wikipedia.org/wiki/Edmonds%E2%80%93Karp_algorithm) 
+
+1. Find a shortest path from a source to a destination, using the Breadth First Search
 1. Find minimum capacity of any link on the path
 1. Reduce capacity of all links on path by minimum capacity
 1. Remove any link that now has zero capacity
