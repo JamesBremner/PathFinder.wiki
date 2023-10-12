@@ -22,6 +22,12 @@ https://en.wikipedia.org/wiki/Edmonds%E2%80%93Karp_algorithm
 
 See Edmonds–Karp
 
+# Prim
+
+[Spans](https://github.com/JamesBremner/PathFinder/wiki/Spans)
+
+https://en.wikipedia.org/wiki/Prim%27s_algorithm
+
 # Tarjan
 
 [Cuts](https://github.com/JamesBremner/PathFinder/wiki/Cuts)
