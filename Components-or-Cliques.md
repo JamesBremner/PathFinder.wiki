@@ -1,4 +1,4 @@
-This option finds the maximal components or the cliques in a graph.  A maximal component is a completely connected subgraph to which no node outside the clique is connected.  A clique is subgrapg where all the vertices are adjacent to each other.
+This option finds the maximal components or the cliques in a graph.  A maximal component is a completely connected subgraph to which no node outside the clique is connected.  A clique is subgraph where all the vertices are adjacent to each other.
 
 # Input
 
