@@ -45,6 +45,6 @@ component: 2 6 10 4 8
 
 ![image](https://github.com/JamesBremner/PathFinder/assets/2046227/cdacc4d4-b5b8-4b6b-9ad4-f4ef618740a1)
 
-## Algorithm
+# Algorithm
 
 Depth First Search
