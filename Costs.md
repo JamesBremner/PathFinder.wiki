@@ -52,7 +52,13 @@ Link costs can be negative.  In this case an offset cost will be added to every 
 
 # Algorithm
 
-Finds path using the Dijkstra algorithm.  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+The appropriate algorithm is automatically applied depending on a check of the edge costs.
+
+If all edge costs are the same, path is found using breadth first search.
+
+If all edge costs are zero or positive, path is found using the Dijkstra algorithm.  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+
+If some edge costs are negative, path is found using the Bellman-Ford algorithm. https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm
 
 # Performance
 
