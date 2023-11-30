@@ -4,6 +4,12 @@
 
 https://en.wikipedia.org/wiki/A*_search_algorithm
 
+# Bellman-Ford
+
+[Costs](https://github.com/JamesBremner/PathFinder/wiki/Costs)
+
+https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm
+
 # Dijkstra
 
 [Costs](https://github.com/JamesBremner/PathFinder/wiki/Costs)
