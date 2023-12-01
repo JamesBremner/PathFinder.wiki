@@ -5,37 +5,33 @@ Find path through a 2D grid maze, or generate a random solvable 2D maze
 The generated mazes are specified in a text file using "ascii art".  
 
 <pre>
-C:\Users\James\code\PathFinder\bin>maze ../dat/maze1.txt
+./dat/maze1.txt
 format maze
-+---+---+---+---+---+---+---+---+
-|   |   |       |       |       |
-+   +   +   +   +---+   +---+   +
-|       |   |   |               |
-+   +---+   +---+   +---+---+---+
-|       |       |       | *   *  
-+   +---+---+   +---+   +   +---+
-  *   *         |     *   *     |
-+---+   +---+---+---+   +---+---+
-|     *   *   * | *   *         |
-+   +---+---+   +   +---+---+   +
-|       |     * | *     |       |
-+---+---+---+   +   +---+---+---+
-|       |     *   * |   |       |
-+   +   +---+   +   +   +   +   +
-|   |           |           |   |
-+---+---+---+---+---+---+---+---+
++---+---+---+---+---+
+s   |               |
++   +   +   +---+---+
+|   |   |           |
++   +---+---+---+   +
+|   |               |
++   +   +---+---+   +
+|       |           |
++---+---+   +---+---+
+|                   e
++---+---+---+---+---+
 </pre>
 
 ```
 '+' represents the corner of a cell
 '|' represents a vertical wall between two cells
 '---' represents a horizontal wall between two cells
+'s' start cell
+'e' end cell
 '*' represents a cell visited on the solution path
 ```
 
 # Algorithm
 
-The path through the maze is found using the Dijkstra algorithm. 
+The path through the maze is found using breadth first search
 
 Two maze generation algorithms are used:
 
