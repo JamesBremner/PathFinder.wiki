@@ -20,5 +20,7 @@ The first line specifies the calculation required.  It must contain
 
 Finds cut vertices using the Tarjan algorithm.  https://en.wikipedia.org/wiki/Biconnected_component
 
+# Performance
 
+This code can handle, without exhausting the default stack size, a graph with 4,720 vertices 13,722 edges from https://dyngraphlab.github.io/ ( 3elt.graph.seq.txt ) in 27 seconds.
 
